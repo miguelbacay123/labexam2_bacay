@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    margin: 5px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button,
+.edit-btn,
+.delete-btn {
+    padding: 8px 16px;
+    margin: 5px;
+    font-size: 0.95em;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button {
+    background-color: #333;
+    color: white;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+.student-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.student-card,
+.course-summary {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: background-color 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.course-summary {
+    margin: 10px auto;
+    width: 300px;
+    text-align: center;
+}
+
+.student-card:hover {
+    background-color: #f0f0f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.centered-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+.centered-page .form-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.centered-page h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.centered-page label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.centered-page input[type="text"],
+.centered-page input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.centered-page .button-group {
+    margin-top: 24px;
+    display: flex;
+    gap: 10px;
+}
+
+.centered-page .button-group button {
+    flex: 1;
+}
+
+@media (max-width: 480px) {
+    .centered-page .form-container {
+        margin: 0 16px;
+    }
+}
